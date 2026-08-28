@@ -1,0 +1,13 @@
+[project]
+name = "hybrid-rag-react-benchmark"
+version = "0.1.0"
+description = "Hybrid BM25 + dense vector RAG engine with cross-encoder reranking, local Mistral-7B ReAct tool-calling, and RAGAS evaluation harness."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+authors = [{ name = "Hassane Skikri" }]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v"
